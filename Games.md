@@ -13,7 +13,7 @@
 * More themes (shapes, animals, colors, patterns)
 * Parent/teacher "How to play" guide
 
-## Furture Games (Ideas)
+## Future Games (Ideas)
 * Pattern Repeat
 * Color/Shape Sorting
 * Spot the Difference
